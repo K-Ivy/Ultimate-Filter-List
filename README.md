@@ -1,6 +1,6 @@
 # Filter Lists
 
-Combined ad, tracker, malware, and phishing filter list — auto-compiled from trusted sources into a single file.
+Combined filter list auto-updated every day from trusted sources. Blocks ads, trackers, malware, phishing, crypto miners, and more. Single-URL subscription for uBlock Origin, Brave, and AdGuard.
 
 ## Subscribe
 
