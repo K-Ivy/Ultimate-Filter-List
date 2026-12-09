@@ -37,6 +37,7 @@ https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/dyndns.txt
 
 # --- Annoyances ---
 https://raw.githubusercontent.com/yokoffing/filterlists/main/click2load.txt
+https://raw.githubusercontent.com/DandelionSprout/adfilt/master/AdRemovalListForUnusualAds.txt
 
 # --- Resource Abuse & Crypto Mining ---
 https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/resource-abuse.txt
