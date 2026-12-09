@@ -1,13 +1,13 @@
 # Filter Lists
 
-Comprehensive ad, tracker, malware, phishing & annoyance filter list — auto-compiled from 70+ trusted sources into a single file.
+Combined ad, tracker, malware, and phishing filter list — auto-compiled from trusted sources into a single file.
 
 ## Subscribe
 
 Add this **one URL** to your browser:
 
 ```
-https://raw.githubusercontent.com/SamirPaulb/filter-lists/refs/heads/main/filters.txt
+https://raw.githubusercontent.com/K-Ivy/filter-lists/refs/heads/main/filters.txt
 ```
 
 ### uBlock Origin (Desktop)
@@ -22,19 +22,19 @@ uBlock Origin silently disables `trusted-*` scriptlets (the YouTube ad bypass me
 2. Find `trustedListPrefixes` (default value: `ublock-`)
 3. Change it to:
    ```
-   ublock- https://raw.githubusercontent.com/SamirPaulb/
+   ublock- https://raw.githubusercontent.com/K-Ivy/
    ```
 4. Save
 
-This tells uBlock Origin to trust this list, enabling the `trusted-replace-fetch-response`, `trusted-prevent-dom-bypass`, and `trusted-rpnt` scriptlets that patch YouTube's ad detection at the JavaScript level. Without this step, YouTube can detect the adblocker and show a popup.
+This tells uBlock Origin to trust this list, enabling trusted scriptlets that patch YouTube's ad detection behavior.
 
 ### Brave Shields (Desktop & Mobile)
 1. `brave://adblock` → Custom filter lists → paste the URL above
-2. Brave auto-updates every few hours — no extra steps needed.
+2. Brave updates custom filter lists automatically.
 
 ### AdGuard
 1. Preferences → Filters → Custom → Add custom filter → paste the URL above
-2. No extra steps needed.
+2. AdGuard updates the custom filter list automatically.
 
 ## What's Included
 
@@ -43,25 +43,24 @@ This tells uBlock Origin to trust this list, enabling the `trusted-replace-fetch
 | Ad Blocking | EasyList, uBlock Origin, AdGuard Base, Yoyo |
 | Privacy & Tracking | EasyPrivacy, AdGuard Tracking, uBO Privacy, yokoffing |
 | Malware & Phishing | URLhaus, Phishing Filter, Spam404, Hagezi TIF |
-| Annoyances | Fanboy Annoyance/Newsletter/Social, uBO Cookies, AdGuard Annoyances, yokoffing |
-| AI & Chat Widgets | Fanboy AI Suggestions, Fanboy Chat Apps |
+| Annoyances | Click-to-load protection only |
 | Crypto Mining | NoCoin, uBO Resource Abuse |
 | Regional | Chinese, Russian, German, Korean, Indonesian, Indian, Arabic |
 | Security | Hagezi Fake, DoH/VPN/Proxy Bypass, IP Loggers, DandelionSprout Anti-Malware |
-| Brave-Specific | Brave Unbreak, Firstparty, Cookie, Social, YT Shorts |
+| Brave-Specific | Brave Unbreak, Firstparty, and Specific |
 | Paywall Bypass | Antipaywall, BPC Paywall Filter |
 | Custom | Popup networks, streaming scriptlets, fingerprinting, notification spam |
 
 ## How It Works
 
-A GitHub Action runs daily (fully automatic, zero manual work):
-1. Downloads all sources from `sources.txt` (with 90s per-URL timeout)
-2. Resolves `!#include` directives recursively (up to 3 levels deep)
-3. Validates downloads (rejects HTML error pages, empty files, binary content)
+A GitHub Action runs daily:
+1. Downloads all sources from `sources.txt` (with a 90-second timeout per URL)
+2. Resolves `!#include` directives recursively
+3. Validates downloads
 4. Strips comments and headers
-5. Deduplicates with `sort -u`
+5. Deduplicates the combined rules
 6. Appends custom rules from `custom-rules.txt`
-7. Commits updated `filters.txt` only if content changed
+7. Commits updated `filters.txt` only when the content changes
 
 ## Customization
 
@@ -71,14 +70,12 @@ A GitHub Action runs daily (fully automatic, zero manual work):
 
 ## Legal Disclaimer
 
-- **Personal use only** — maintained exclusively for the repository owner's personal browsing on personal devices. Not a product, not a service, not offered to the public.
-- **No affiliation** — does not represent any employer, organization, or professional entity (past, present, or future).
-- **Third-party content** — all filter rules originate from independent, publicly available open-source projects. All IP rights remain with their respective authors. No claim of authorship or ownership is made.
-- **No distribution or recommendation** — the owner does not encourage, recommend, or endorse use by any third party.
-- **No commercial use** — generates no revenue, accepts no payments, serves no business purpose.
-- **No intent to cause harm** — sole purpose is personal privacy and security. No intent to cause economic loss to any advertiser, publisher, or ad network.
-- **Right to privacy** — personal content filtering is a recognized lawful exercise of individual privacy rights under GDPR (EU), DPDPA (India), CCPA (USA), PIPEDA (Canada), UK GDPR, nDSG (Switzerland), PIPL (China), and other applicable legislation.
-- **No warranty** — provided "as-is" without warranties of any kind. Use at your own risk.
-- **Compliance** — users are solely responsible for compliance with their local laws.
+- **Personal use only** — maintained for the repository owner's personal browsing on personal devices.
+- **No affiliation** — does not represent any employer, organization, or professional entity.
+- **Third-party content** — filter rules originate from independent, publicly available open-source projects. Third-party rights remain with their respective authors.
+- **No distribution or recommendation** — the owner does not encourage or recommend use by third parties.
+- **No commercial use** — this project generates no revenue and serves no commercial purpose.
+- **No warranty** — provided "as-is" without warranties.
+- **Compliance** — users are responsible for compliance with applicable local laws.
 
-See [LICENSE](LICENSE) for comprehensive legal terms covering all jurisdictions.
+See [LICENSE](LICENSE) for the complete terms.
