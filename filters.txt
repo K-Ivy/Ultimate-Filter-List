@@ -1,6 +1,6 @@
 ! Title: Ultimate Filter List
-! Description: Comprehensive ad, tracker, malware, phishing & annoyance protection
-! Last updated: 2026-12-09 20:19:56 UTC
+! Description: Combined filter list auto-updated every day from trusted sources. Blocks ads, trackers, malware, phishing, crypto miners, and more
+! Last updated: 2026-12-09 20:27:50 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/K-Ivy/Ultimate-Filter-List
 ! License: https://github.com/K-Ivy/Ultimate-Filter-List/blob/main/LICENSE
