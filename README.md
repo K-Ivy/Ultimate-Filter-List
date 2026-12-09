@@ -48,11 +48,13 @@ This tells uBlock Origin to trust this list, enabling trusted scriptlets that pa
 | Security | Hagezi Fake, DoH/VPN/Proxy Bypass, IP Loggers, DandelionSprout Anti-Malware |
 | Brave-Specific | Brave Unbreak, Firstparty, and Specific |
 | Paywall Bypass | Antipaywall, BPC Paywall Filter |
-| Custom | Popup networks, streaming scriptlets, fingerprinting, notification spam, Specific |
+| Custom | Popup networks, streaming scriptlets, fingerprinting, notification spam, site specific extras |
 
 ## Request a Filter
 
 Filters/lists can be requested for consideration. Please [create an issue](https://github.com/K-Ivy/Ultimate-Filter-List/issues/new) with details about the filter/list you would like added.
+
+- Combined Annoyance & Regional filter lists are not included by choice and should not be recommanded. It's better to be able to separately get/enable only the desired ones. Keeps this list purposeful.
 
 ---
 
