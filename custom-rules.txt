@@ -159,3 +159,11 @@ reddit.com###right-sidebar-container[style*="filter: blur"]:style(filter: none !
 reddit.com###right-sidebar-container svg[icon-name="nsfw-fill"]:style(display: none !important;)
 reddit.com###right-sidebar-container .bg-media-background:style(background: transparent !important; background-color: transparent !important;)
 reddit.com##a.viewInApp[slot="view-in-app-button"]
+
+! --- Disqus Click-to-Load (uBlock Origin) ---
+! Based on gorhill's Disqus click-to-load filters. Disqus embeds are blocked by default;
+! the uBO placeholder lets you load comments explicitly when wanted.
+||disqus.com/forums/*/embed.js$script,redirect=disqus.com/forums/*/embed.js
+||disqus.com/embed.js$script,redirect=disqus.com/embed.js
+||disqus.com/count.js$script
+@@||disqus.com/embed.js?_=1457540*$script
