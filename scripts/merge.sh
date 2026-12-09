@@ -310,7 +310,7 @@ timestamp=$(date -u '+%Y-%m-%d %H:%M:%S UTC')
 # Build the final file
 cat > "$OUTPUT" << HEADER
 ! Title: Ultimate Filter List
-! Description: Comprehensive ad, tracker, malware, phishing & annoyance protection
+! Description: Combined filter list auto-updated every day from trusted sources. Blocks ads, trackers, malware, phishing, crypto miners, and more
 ! Last updated: ${timestamp}
 ! Expires: 1 day
 ! Homepage: https://github.com/K-Ivy/Ultimate-Filter-List
