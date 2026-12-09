@@ -40,16 +40,22 @@ This tells uBlock Origin to trust this list, enabling trusted scriptlets that pa
 
 | Category | Sources |
 |----------|---------|
-| Ad Blocking | EasyList, uBlock Origin, AdGuard Base, Yoyo |
+| Ad Blocking | EasyList, uBlock Origin, AdGuard Base, Yoyo, DandelionSprout |
 | Privacy & Tracking | EasyPrivacy, AdGuard Tracking, uBO Privacy, yokoffing |
 | Malware & Phishing | URLhaus, Phishing Filter, Spam404, Hagezi TIF |
-| Annoyances | Click-to-load protection only |
+| Annoyances | Click-to-load |
 | Crypto Mining | NoCoin, uBO Resource Abuse |
 | Regional | Chinese, Russian, German, Korean, Indonesian, Indian, Arabic |
 | Security | Hagezi Fake, DoH/VPN/Proxy Bypass, IP Loggers, DandelionSprout Anti-Malware |
 | Brave-Specific | Brave Unbreak, Firstparty, and Specific |
 | Paywall Bypass | Antipaywall, BPC Paywall Filter |
-| Custom | Popup networks, streaming scriptlets, fingerprinting, notification spam |
+| Custom | Popup networks, streaming scriptlets, fingerprinting, notification spam, Specific |
+
+## Request a Filter
+
+Filters/lists can be requested for consideration. Please [create an issue](https://github.com/K-Ivy/filter-lists/issues/new) with details about the filter/list you would like added. Lists should only be from actively maintained sources, nothing outdated or abandoned.
+
+---
 
 ## How It Works
 
