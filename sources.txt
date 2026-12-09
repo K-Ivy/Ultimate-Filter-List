@@ -13,6 +13,7 @@ https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-mo
 https://filters.adtidy.org/extension/ublock/filters/2_without_easylist.txt
 https://filters.adtidy.org/extension/ublock/filters/11.txt
 https://pgl.yoyo.org/adservers/serverlist.php?hostformat=adblockplus&showintro=0&mimetype=plaintext
+https://raw.githubusercontent.com/DandelionSprout/adfilt/master/AdRemovalListForUnusualAds.txt
 
 # --- Privacy & Tracking ---
 https://easylist.to/easylist/easyprivacy.txt
@@ -37,7 +38,6 @@ https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/dyndns.txt
 
 # --- Annoyances ---
 https://raw.githubusercontent.com/yokoffing/filterlists/main/click2load.txt
-https://raw.githubusercontent.com/DandelionSprout/adfilt/master/AdRemovalListForUnusualAds.txt
 
 # --- Resource Abuse & Crypto Mining ---
 https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/resource-abuse.txt
@@ -55,7 +55,7 @@ https://filters.adtidy.org/extension/ublock/filters/224.txt
 https://filters.adtidy.org/extension/ublock/filters/1.txt
 https://filters.adtidy.org/extension/ublock/filters/7.txt
 https://easylist-downloads.adblockplus.org/easylistchina.txt
-https://raw.githubusercontent.com/easylist/ruadlist/master/RuAdList-uBO.txt
+https://raw.githubusercontent.com/ruadlist/ruadlist/master/RuAdList-uBO.txt
 https://easylist-downloads.adblockplus.org/easylistgermany.txt
 https://fanboy.co.nz/fanboy-korean.txt
 https://raw.githubusercontent.com/realodix/AdBlockID/main/dist/adblockid.adfl.txt
